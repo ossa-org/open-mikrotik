@@ -1,0 +1,37 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Open Home and Open MikroTik
+      placeholder: Open Home 0.1.4, Open MikroTik 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: router
+    attributes:
+      label: Router and RouterOS
+      description: The model and the version, from System, Resources in the router.
+      placeholder: hAP ax2, RouterOS 7.20
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: From Open Home, the page of the plugin in the settings.
+      render: text
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private data
+      options:
+        - label: I removed public addresses, names of networks and the names of people.
+          required: true

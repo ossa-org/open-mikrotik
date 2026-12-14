@@ -1,0 +1,16 @@
+[package]
+name = "open-mikrotik-pretend"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio"] }
+gif = { version = "0.14", default-features = false, features = ["std"] }
+tokio.workspace = true
+
+[lints]
+workspace = true

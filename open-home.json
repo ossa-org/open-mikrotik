@@ -1,0 +1,11 @@
+{
+  "protocol": 1,
+  "id": "open-mikrotik",
+  "name": "Open MikroTik",
+  "version": "0.1.0",
+  "openHome": "0.1.0",
+  "description": "Traffic, ports and load of a MikroTik router, without an account",
+  "run": "bin/open-mikrotik-plugin",
+  "view": true,
+  "metrics": ["routers", "routers_silent"]
+}
